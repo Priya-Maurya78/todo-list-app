@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager | Interactive To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app-container">
+    <header class="app-header">
+      <h1>My Task Manager</h1>
+      <p>Organize your daily goals — saved automatically in your browser</p>
+    </header>
+
+    <!-- Task Input Section -->
+    <div class="input-group">
+      <input 
+        type="text" 
+        id="task-input" 
+        placeholder="Add a new task..." 
+        aria-label="New task description"
+      />
+      <button id="add-btn" type="button">Add Task</button>
+    </div>
+
+    <!-- Filter & Counter Bar -->
+    <div class="status-bar">
+      <span id="task-count">0 tasks remaining</span>
+      <button id="clear-completed" type="button" class="text-btn">Clear Completed</button>
+    </div>
+
+    <!-- Dynamic Task List -->
+    <ul id="task-list" class="task-list" aria-label="Task List"></ul>
+
+    <!-- Empty State Message -->
+    <p id="empty-state" class="empty-state">No tasks yet. Add one above to get started!</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
